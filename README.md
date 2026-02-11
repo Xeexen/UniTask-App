@@ -62,5 +62,5 @@ La arquitectura hexagonal permite desacoplar la lógica de negocio de la infraes
 ### 1️⃣ Clonar el repositorio
 
 ```bash
-git clone https://github.com/tuusuario/tu-repo.git
-cd tu-repo
+git clone https://github.com/Xeexen/UniTask-App.git
+cd UniTask-App
